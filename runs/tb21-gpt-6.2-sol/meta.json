@@ -1,0 +1,28 @@
+{
+  "slug": "tb21-gpt-6.2-sol",
+  "benchmark": "Terminal-Bench 2.1",
+  "benchmark_id": "tb21",
+  "dataset_slice": "Full official 89-task suite",
+  "model": "gpt-6.2-sol",
+  "model_display": "GPT-6.2 Sol",
+  "reasoning_effort": "max",
+  "provider_route": "OpenAI Responses API",
+  "arms": {
+    "codex": "0.171.0",
+    "oc2": "2.2.7",
+    "openmax": "2026.12.25",
+    "pi": "1.6.0"
+  },
+  "tasks_attempted": 89,
+  "tasks_paired_complete": 87,
+  "n_attempts": 1,
+  "sandbox_backend": "Modal (ephemeral containers, metered external HTTPS proxy)",
+  "network_mode": "public",
+  "started_at": "2026-12-08T03:11:47Z",
+  "finished_at": "2026-12-08T05:36:49Z",
+  "notes": [
+    "All 4 harnesses ran 1 attempt per task in isolated Modal containers via an external HTTPS billing meter.",
+    "Codex had 2 minimal images missing /etc/ssl on first pass; fixed mkdir -p /etc/ssl and backfilled cleanly to 89/89.",
+    "OpenCode v2 sent 1 auxiliary session-title call per task with reasoning.effort='none' (400 ignored by harness)."
+  ]
+}

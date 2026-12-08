@@ -1,0 +1,27 @@
+{
+  "slug": "tb21-gpt-6.2-astra",
+  "benchmark": "Terminal-Bench 2.1",
+  "benchmark_id": "tb21",
+  "dataset_slice": "Full official 89-task suite",
+  "model": "gpt-6.2-astra",
+  "model_display": "GPT-6.2 Astra",
+  "reasoning_effort": "max",
+  "provider_route": "OpenAI Responses API",
+  "arms": {
+    "codex": "0.171.0",
+    "oc2": "2.2.7",
+    "openmax": "2026.12.25",
+    "pi": "1.6.0"
+  },
+  "tasks_attempted": 89,
+  "tasks_paired_complete": 87,
+  "n_attempts": 1,
+  "sandbox_backend": "Modal (ephemeral containers, metered external HTTPS proxy)",
+  "network_mode": "public",
+  "started_at": "2026-12-08T03:30:53Z",
+  "finished_at": "2026-12-08T06:05:37Z",
+  "notes": [
+    "32 Chunk-6 trials that touched the initial $345 meter cap (including 9 passing trials) were rerun outcome-blind and merged cleanly (0 cap hits remaining).",
+    "Pi 1.6.0 sends top-level reasoning.effort='medium' alongside an input configuration_update requesting max."
+  ]
+}

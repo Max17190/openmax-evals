@@ -1,0 +1,26 @@
+{
+  "slug": "deepswe-gpt-6-luna",
+  "benchmark": "DeepSWE v1.1 (Offline)",
+  "benchmark_id": "deepswe",
+  "dataset_slice": "Fixed 20-task offline slice (seed=20261225)",
+  "model": "gpt-6-luna",
+  "model_display": "GPT-6 Luna",
+  "reasoning_effort": "max",
+  "provider_route": "OpenAI Responses API (45 RPM meter gate)",
+  "arms": {
+    "codex": "0.171.0",
+    "oc2": "2.2.7",
+    "openmax": "2026.12.25",
+    "pi": "1.6.0"
+  },
+  "tasks_attempted": 20,
+  "tasks_paired_complete": 19,
+  "n_attempts": 1,
+  "sandbox_backend": "Modal (ephemeral containers, metered external HTTPS proxy)",
+  "network_mode": "no-network (meter proxy allowlisted only)",
+  "started_at": "2026-12-08T07:39:05Z",
+  "finished_at": "2026-12-08T11:16:19Z",
+  "notes": [
+    "Agent runs with network_mode='no-network' (only meter proxy host allowlisted); verification runs in a separate clean container."
+  ]
+}

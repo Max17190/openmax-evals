@@ -1,0 +1,25 @@
+{
+  "slug": "deepswe-deepseek-v4.1-flash",
+  "benchmark": "DeepSWE v1.1 (Offline)",
+  "benchmark_id": "deepswe",
+  "dataset_slice": "Fixed 20-task offline slice (seed=20261225)",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "model_display": "DeepSeek-V4.1-Flash",
+  "reasoning_effort": "high",
+  "provider_route": "OpenRouter (deepinfra/fp8, Chat Completions)",
+  "arms": {
+    "oc2": "2.2.7",
+    "openmax": "2026.12.25",
+    "pi": "1.6.0"
+  },
+  "tasks_attempted": 20,
+  "tasks_paired_complete": 20,
+  "n_attempts": 1,
+  "sandbox_backend": "Modal (ephemeral containers, metered external HTTPS proxy)",
+  "network_mode": "no-network (meter proxy allowlisted only)",
+  "started_at": "2026-12-08T07:52:59Z",
+  "finished_at": "2026-12-08T09:33:34Z",
+  "notes": [
+    "Agent runs with network_mode='no-network' (only meter proxy host allowlisted); verification runs in a separate clean container."
+  ]
+}

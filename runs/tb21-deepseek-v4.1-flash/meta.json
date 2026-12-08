@@ -1,0 +1,25 @@
+{
+  "slug": "tb21-deepseek-v4.1-flash",
+  "benchmark": "Terminal-Bench 2.1",
+  "benchmark_id": "tb21",
+  "dataset_slice": "Full official 89-task suite",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "model_display": "DeepSeek-V4.1-Flash",
+  "reasoning_effort": "high",
+  "provider_route": "OpenRouter (deepinfra/fp8, Chat Completions)",
+  "arms": {
+    "oc2": "2.2.7",
+    "openmax": "2026.12.25",
+    "pi": "1.6.0"
+  },
+  "tasks_attempted": 89,
+  "tasks_paired_complete": 87,
+  "n_attempts": 1,
+  "sandbox_backend": "Modal (ephemeral containers, metered external HTTPS proxy)",
+  "network_mode": "public",
+  "started_at": "2026-12-08T03:07:45Z",
+  "finished_at": "2026-12-08T07:52:18Z",
+  "notes": [
+    "4 trials that hit the initial 3600s Modal container limit before grading were backfilled with a 7200s container limit and merged."
+  ]
+}
